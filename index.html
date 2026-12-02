@@ -8,430 +8,276 @@
     <meta name="author" content="Hyunyoung Jung">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-      <tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Hyunyoung Jung
-                </p>
-                <p>I am a second-year Ph.D. student in Robotics at <a href="https://www.gatech.edu/">Georgia Tech</a>, advised by <a href="https://faculty.cc.gatech.edu/~sha9/">Dr. Sehoon Ha</a> and working closely with <a href="https://www.dynamicrobot.kaist.ac.kr/">Dr. Hae-Won Park</a>.
-                  Before my Ph.D., I received my Master's degree in Electrical and Computer Engineering from Georgia Tech and Bachelor's degree in Mechanical Engineering and Computer Science and Engineering at <a href="https://www.snu.ac.kr/index.html"> Seoul National University</a>.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:hjung331@gatech.edu">Email</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com/citations?user=xR0ESPUAAAAJ&hl=ko&citsig=AD-1fHZJa2SAuKKkTInL3DjXIfy9">Google Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://twitter.com/HyunyoungJung5">Twitter</a> &nbsp;/&nbsp;
-                  <a href="https://www.linkedin.com/in/hyunyoung-jung">Linkedin</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/HyunyoungJung/">Github</a>
-                </p>
-              </td>
-              <td style="padding: 20px 20px 20px 0px; width: 25%;">
-                <img class="profile-photo" alt="profile photo" src="images/hyunyoung.jpg">
-            </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Research</h2>
-                <p>
-                  My research focuses on developing learning-based control algorithms that enable robust, agile, and interactive robot behaviors in human-centered environments. I have worked on integrating model-based control with reinforcement learning for quadrupedal and humanoid locomotion. Currently, I am exploring whole-body humanoid manipulation using human data.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+    <main class="page">
+      <header class="intro">
+        <div class="intro-text">
+          <h1>Hyunyoung Jung</h1>
+          <p class="bio">I am a third-year Ph.D. student in Robotics at <a href="https://www.gatech.edu/">Georgia Tech</a>, advised by <a href="https://faculty.cc.gatech.edu/~sha9/">Dr. Sehoon Ha</a> and working closely with <a href="https://www.dynamicrobot.kaist.ac.kr/">Dr. Hae-Won Park</a>.
+            Before my Ph.D., I received my Master's degree in Electrical and Computer Engineering from Georgia Tech and Bachelor's degree in Mechanical Engineering and Computer Science and Engineering at <a href="https://www.snu.ac.kr/index.html">Seoul National University</a>.
+          </p>
+          <p class="contact">
+            <a href="mailto:hjung331@gatech.edu">Email</a>
+            <a href="https://scholar.google.com/citations?user=xR0ESPUAAAAJ&hl=en">Google Scholar</a>
+            <a href="https://twitter.com/HyunyoungJung5">Twitter</a>
+            <a href="https://www.linkedin.com/in/hyunyoung-jung">LinkedIn</a>
+            <a href="https://github.com/HyunyoungJung/">GitHub</a>
+          </p>
+        </div>
+        <img class="portrait" alt="Hyunyoung Jung" src="images/hyunyoung.jpg">
+      </header>
 
-          <table>
-            <tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle; line-height:10px">
-                    <h2>Publications and Preprints</h2><br>(*: equal contribution)
-                </td>
-            </tr>
-            </tbody>
-          </table>
+      <section>
+        <h2>Research</h2>
+        <p class="research">
+          My research focuses on developing learning-based control algorithms that enable robust, agile, and interactive robot behaviors in human-centered environments. I have worked on integrating model-based control with reinforcement learning for quadrupedal and humanoid locomotion. Currently, I am exploring whole-body humanoid manipulation using human data.
+        </p>
+      </section>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:-20px"><tbody>
-            <tr onmouseout="ppf_stop()" onmouseover="ppf_start()">
-              <td style="padding:20px;width:25%;vertical-align:top">
-                <div class="one">
-                  <div class="two" id='ppf_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="project_teasers/ppf/teaser.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='project_teasers/ppf/teaser.png' width="160">
-                </div>
-                <script type="text/javascript">
-                  function ppf_start() {
-                    document.getElementById('ppf_image').style.opacity = "1";
-                  }
-      
-                  function ppf_stop() {
-                    document.getElementById('ppf_image').style.opacity = "0";
-                  }
-                  ppf_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:top">
-                <a href="projects/ppf/ppf.html">
-                  <span class="papertitle">PPF: Pre-training and Preservative Fine-tuning of Humanoid Locomotion via Model-Assumption-based Regularization</span>
-                </a>
-                <br>
-                <strong>Hyunyoung Jung*</strong>,
-                <a href="https://guzhaoyuan.com/">Zhaoyuan Gu*</a>,
-                <a href="https://www.me.gatech.edu/faculty/zhao">Ye Zhao</a>, 
-                <a href="https://www.dynamicrobot.kaist.ac.kr/">Hae-Won Park</a>,
-                <a href="https://faculty.cc.gatech.edu/~sha9/">Sehoon Ha</a>
-                <br>
-                <em>RA-L</em>, 2025
-                <br>
-                <a href="projects/ppf/ppf.html">project page</a>
-                /
-                <a href="https://youtu.be/bmWyOg3qlHc">video</a>
-                /
-                <a href="https://arxiv.org/abs/2504.09833">arXiv</a>
-                <!-- / -->
-                <!-- <a href="projects/ppf/IFM_Digit_arxiv.pdf">Paper</a> -->
-                <p></p>
-                <p>
-                  We introduce a learning framework for effectively training a humanoid locomotion policy that imitates the behavior of a model-based controller while extending its capabilities to handle more complex locomotion tasks.
-                </p>
-              </td>
-            </tr>
-            
+      <section>
+        <h2>Publications and Preprints <small>(*: equal contribution)</small></h2>
 
-            <tr onmouseout="ifm_stop()" onmouseover="ifm_start()">
-              <td style="padding:20px;width:25%;vertical-align:top">
-                <div class="one">
-                  <div class="two" id='ifm_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="project_teasers/IFM_teaser/teaser.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='project_teasers/IFM_teaser/IFM_teaser.png' width="160">
-                </div>
-                <script type="text/javascript">
-                  function ifm_start() {
-                    document.getElementById('ifm_image').style.opacity = "1";
-                  }
+        <article class="pub">
+          <div class="teaser">
+            <img src="project_teasers/ppf/teaser.png" alt="">
+            <video muted autoplay loop>
+              <source src="project_teasers/ppf/teaser.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <a class="pub-title" href="projects/ppf/ppf.html">PPF: Pre-training and Preservative Fine-tuning of Humanoid Locomotion via Model-Assumption-based Regularization</a>
+            <p class="authors">
+              <strong>Hyunyoung Jung*</strong>,
+              <a href="https://guzhaoyuan.com/">Zhaoyuan Gu*</a>,
+              <a href="https://www.me.gatech.edu/faculty/zhao">Ye Zhao</a>,
+              <a href="https://www.dynamicrobot.kaist.ac.kr/">Hae-Won Park</a>,
+              <a href="https://faculty.cc.gatech.edu/~sha9/">Sehoon Ha</a>
+            </p>
+            <p class="venue"><em>RA-L</em>, 2025</p>
+            <p class="pub-links">
+              <a href="projects/ppf/ppf.html">project page</a>
+              /
+              <a href="https://youtu.be/bmWyOg3qlHc">video</a>
+              /
+              <a href="https://arxiv.org/abs/2504.09833">arXiv</a>
+            </p>
+            <p class="summary">
+              We introduce a learning framework for effectively training a humanoid locomotion policy that imitates the behavior of a model-based controller while extending its capabilities to handle more complex locomotion tasks.
+            </p>
+          </div>
+        </article>
 
-                  function ifm_stop() {
-                    document.getElementById('ifm_image').style.opacity = "0";
-                  }
-                  ifm_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:top">
-                <a href="projects/ifm/ifm.html">
-                  <span class="papertitle">Imitating and Finetuning Model Predictive Control for Robust and Symmetric Quadrupedal Locomotion</span>
-                </a>
-                <br>
-                Donghoon Youm*,
-                <strong>Hyunyoung Jung*</strong>,
-                Hyeongjun Kim,
-                <a href="https://www.railab.kaist.ac.kr/">Jemin Hwangbo</a>,  <br>
-                <a href="https://www.dynamicrobot.kaist.ac.kr/">Hae-Won Park</a>,
-                <a href="https://faculty.cc.gatech.edu/~sha9/">Sehoon Ha</a>
-                <br>
-                <em>RA-L</em>, 2023
-                <br>
-                <a href="projects/ifm/ifm.html">project page</a>
-                /
-                <a href="https://youtu.be/KmL7mlGBkys">video</a>
-                /
-                <a href="https://arxiv.org/abs/2311.02304">arXiv</a>
-                <p></p>
-                <p>
-                  We propose a learning framework that can bridge between model-based and learning-based approaches for legged robot control by imitating expert model predictive control (MPC) and fine-tuning the pre-trained policy with reinforcement learning.
-                </p>
-              </td>
-            </tr>
-            
+        <article class="pub">
+          <div class="teaser">
+            <img src="project_teasers/IFM_teaser/IFM_teaser.png" alt="">
+            <video muted autoplay loop>
+              <source src="project_teasers/IFM_teaser/teaser.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <a class="pub-title" href="projects/ifm/ifm.html">Imitating and Finetuning Model Predictive Control for Robust and Symmetric Quadrupedal Locomotion</a>
+            <p class="authors">
+              Donghoon Youm*,
+              <strong>Hyunyoung Jung*</strong>,
+              Hyeongjun Kim,
+              <a href="https://www.railab.kaist.ac.kr/">Jemin Hwangbo</a>,
+              <a href="https://www.dynamicrobot.kaist.ac.kr/">Hae-Won Park</a>,
+              <a href="https://faculty.cc.gatech.edu/~sha9/">Sehoon Ha</a>
+            </p>
+            <p class="venue"><em>RA-L</em>, 2023</p>
+            <p class="pub-links">
+              <a href="projects/ifm/ifm.html">project page</a>
+              /
+              <a href="https://youtu.be/KmL7mlGBkys">video</a>
+              /
+              <a href="https://arxiv.org/abs/2311.02304">arXiv</a>
+            </p>
+            <p class="summary">
+              We propose a learning framework that can bridge between model-based and learning-based approaches for legged robot control by imitating expert model predictive control (MPC) and fine-tuning the pre-trained policy with reinforcement learning.
+            </p>
+          </div>
+        </article>
 
-            <tr onmouseout="adaptmanip_stop()" onmouseover="adaptmanip_start()">
-              <td style="padding:20px;width:25%;vertical-align:top">
-                <div class="one">
-                  <div class="two" id='adaptmanip_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="project_teasers/adaptmani/adaptManip.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='project_teasers/adaptmani/first_frame.png' width="160">
-                </div>
-                <script type="text/javascript">
-                  function adaptmanip_start() {
-                    document.getElementById('adaptmanip_image').style.opacity = "1";
-                  }
+        <article class="pub">
+          <div class="teaser">
+            <img src="project_teasers/adaptmani/first_frame.png" alt="">
+            <video muted autoplay loop>
+              <source src="project_teasers/adaptmani/adaptManip.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <a class="pub-title" href="https://morganbyrd03.github.io/adaptmanip/">AdaptManip: Learning Adaptive Whole-Body Object Lifting and Delivery with Online Recurrent State Estimation</a>
+            <p class="authors">
+              <a href="https://morganbyrd03.github.io/" target="_blank">Morgan Byrd</a>,
+              <a href="https://romansabaek.github.io/" target="_blank">Donghoon Baek</a>,
+              <a href="https://sites.google.com/view/kartik-garg/home" target="_blank">Kartik Garg</a>,
+              <strong>Hyunyoung Jung</strong>,
+              <a href="https://dscho1234.github.io/" target="_blank">Daesol Cho</a>,
+              <a href="https://itsmaks.com/" target="_blank">Maks Sorokin</a>,
+              <a href="https://www.linkedin.com/in/robert-wright-690764b0" target="_blank">Robert Wright</a>,
+              <a href="https://faculty.cc.gatech.edu/~sha9/" target="_blank">Sehoon Ha</a>
+            </p>
+            <p class="venue"><em>Under Review</em></p>
+            <p class="pub-links">
+              <a href="https://morganbyrd03.github.io/adaptmanip/">project page</a>
+              /
+              <a href="https://arxiv.org/abs/2602.14363">arXiv</a>
+            </p>
+            <p class="summary">
+              We introduce AdaptManip, a fully autonomous framework that enables humanoid robots to navigate, lift objects, and deliver them in an integrated manner. Its recurrent pose estimator provides robust state estimation under intermittent and noisy visual observations, supporting reliable closed-loop loco-manipulation.
+            </p>
+          </div>
+        </article>
 
-                  function adaptmanip_stop() {
-                    document.getElementById('adaptmanip_image').style.opacity = "0";
-                  }
-                  adaptmanip_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:top">
-                <a href="https://morganbyrd03.github.io/adaptmanip/">
-                  <span class="papertitle">AdaptManip: Learning Adaptive Whole-Body Object Lifting and Delivery with Online Recurrent State Estimation</span>
-                </a>
-                <br>
-                <a href="https://morganbyrd03.github.io/" target="_blank">Morgan Byrd</a>,
-                <a href="https://romansabaek.github.io/" target="_blank">Donghoon Baek</a>, 
-                <a href="https://sites.google.com/view/kartik-garg/home" target="_blank">Kartik Garg</a>, 
-                <strong>Hyunyoung Jung</strong>,
-                <a href="https://dscho1234.github.io/" target="_blank">Daesol Cho</a>,
-                <a href="https://itsmaks.com/" target="_blank">Maks Sorokin</a>, 
-                <a href="https://www.linkedin.com/in/robert-wright-690764b0" target="_blank">Robert Wright</a>, 
-                <a href="https://faculty.cc.gatech.edu/~sha9/" target="_blank">Sehoon Ha</a>,
-                <br>
-                <em>Under Review</em>
-                <br>
-                <a href="https://morganbyrd03.github.io/adaptmanip/">project page</a>
-                /
-                <a href="https://arxiv.org/abs/2602.14363">arXiv</a>
-                <p>
-                  We introduce AdaptManip, a fully autonomous framework that enables humanoid robots to navigate, lift objects, and deliver them in an integrated manner. Its recurrent pose estimator provides robust state estimation under intermittent and noisy visual observations, supporting reliable closed-loop loco-manipulation.
-                </p>
-              </td>
-            </tr>
+        <article class="pub">
+          <div class="teaser">
+            <img src="project_teasers/optskill/first_frame.png" alt="">
+            <video muted autoplay loop>
+              <source src="project_teasers/optskill/opt2skill.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <a class="pub-title" href="https://opt2skill.github.io">Opt2Skill: Imitating Dynamically-feasible Whole-Body Trajectories for Versatile Humanoid Loco-Manipulation</a>
+            <p class="authors">
+              <a href="https://fukangl.github.io/">Fukang Liu</a>,
+              <a href="https://guzhaoyuan.com/" target="_blank">Zhaoyuan Gu</a>,
+              <a href="https://missinglight.github.io/" target="_blank">Yilin Cai</a>,
+              <a href="https://ziyi-zhou.github.io/" target="_blank">Ziyi Zhou</a>,
+              <strong>Hyunyoung Jung</strong>,
+              <a href="https://scholar.google.com/citations?user=fPNCtVQAAAAJ&hl=en" target="_blank">Jaehwi Jang</a>,
+              <a href="https://opt2skill.github.io/" target="_blank">Shijie Zhao</a>,
+              <a href="https://faculty.cc.gatech.edu/~sha9/" target="_blank">Sehoon Ha</a>,
+              <a href="https://research.gatech.edu/people/yue-chen" target="_blank">Yue Chen</a>,
+              <a href="https://faculty.cc.gatech.edu/~danfei/" target="_blank">Danfei Xu</a>,
+              <a href="https://research.gatech.edu/people/ye-zhao" target="_blank">Ye Zhao</a>
+            </p>
+            <p class="venue"><em>RA-L</em>, 2025</p>
+            <p class="pub-links">
+              <a href="https://opt2skill.github.io">project page</a>
+              /
+              <a href="https://www.youtube.com/watch?v=DRHfpCYXJfU">video</a>
+              /
+              <a href="https://arxiv.org/abs/2409.20514">arXiv</a>
+            </p>
+            <p class="summary">
+              We introduce Opt2Skill, an end-to-end pipeline that combines model-based trajectory optimization with RL to achieve robust whole-body loco-manipulation.
+            </p>
+          </div>
+        </article>
 
+        <article class="pub">
+          <div class="teaser">
+            <img src="project_teasers/crossloco/teaser.png" alt="">
+            <video muted autoplay loop>
+              <source src="project_teasers/crossloco/teaser.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <a class="pub-title" href="projects/crossloco/crossloco.html">CrossLoco: Human Motion Driven Control of Legged Robots via Guided Unsupervised Reinforcement Learning</a>
+            <p class="authors">
+              <a href="https://easypapersniper.github.io/">Tianyu Li</a>,
+              <strong>Hyunyoung Jung</strong>,
+              <a href="https://sites.gatech.edu/matthew-gombolay/">Matthew Gombolay</a>,
+              <a href="https://ce.gatech.edu/directory/person/yong-kwon-cho">Yong Kwon Cho</a>,
+              <a href="https://faculty.cc.gatech.edu/~sha9/">Sehoon Ha</a>
+            </p>
+            <p class="venue"><em>ICLR</em>, 2024</p>
+            <p class="pub-links">
+              <a href="projects/crossloco/crossloco.html">project page</a>
+              /
+              <a href="https://youtu.be/dBM2sTUcO-I">video</a>
+              /
+              <a href="https://arxiv.org/abs/2309.17046">arXiv</a>
+              /
+              <a href="https://openreview.net/pdf?id=UCfz492fM8">paper</a>
+            </p>
+            <p class="summary">
+              We introduce a guided unsupervised reinforcement learning framework that simultaneously learns robot skills and their correspondence to human motions.
+            </p>
+          </div>
+        </article>
+      </section>
 
+      <section>
+        <h2>Education</h2>
+        <ul class="entries">
+          <li>
+            <div>
+              <h3>Georgia Institute of Technology</h3>
+              <p>Ph.D. in Robotics</p>
+            </div>
+            <p class="when">Aug. 2024 – Present</p>
+          </li>
+          <li>
+            <div>
+              <h3>Georgia Institute of Technology</h3>
+              <p>M.S. in Electrical and Computer Engineering</p>
+            </div>
+            <p class="when">Aug. 2022 – May 2024</p>
+          </li>
+          <li>
+            <div>
+              <h3>Seoul National University</h3>
+              <p>B.S. in Mechanical Engineering</p>
+              <p>B.S. in Computer Science and Engineering</p>
+            </div>
+            <p class="when">Mar. 2016 – Aug. 2022</p>
+          </li>
+        </ul>
+      </section>
 
+      <section>
+        <h2>Work and Teaching Experiences</h2>
+        <ul class="entries">
+          <li>
+            <div>
+              <h3>CS 8803 Deep Reinforcement Learning for Intel. Control</h3>
+              <p>Teaching Assistant</p>
+              <p>Georgia Institute of Technology</p>
+            </div>
+            <p class="when">Spring 2024</p>
+          </li>
+          <li>
+            <div>
+              <h3>CS 3451 Computer Graphics</h3>
+              <p>Teaching Assistant</p>
+              <p>Georgia Institute of Technology</p>
+            </div>
+            <p class="when">Spring 2023</p>
+          </li>
+          <li>
+            <div>
+              <h3>Saige Research</h3>
+              <p>Research Intern</p>
+            </div>
+            <p class="when">Apr. 2021 – Dec. 2021</p>
+          </li>
+          <li>
+            <div>
+              <h3>Samsung Electronics</h3>
+              <p>Student Intern</p>
+            </div>
+            <p class="when">Jan. 2021 – Feb. 2021</p>
+          </li>
+        </ul>
+      </section>
 
-
-
-            <tr onmouseout="optskill_stop()" onmouseover="optskill_start()">
-              <td style="padding:20px;width:25%;vertical-align:top">
-                <div class="one">
-                  <div class="two" id='optskill_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="project_teasers/optskill/opt2skill.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='project_teasers/optskill/first_frame.png' width="160">
-                </div>
-                <script type="text/javascript">
-                  function optskill_start() {
-                    document.getElementById('optskill_image').style.opacity = "1";
-                  }
-
-                  function optskill_stop() {
-                    document.getElementById('optskill_image').style.opacity = "0";
-                  }
-                  optskill_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:top">
-                <a href="https://opt2skill.github.io">
-                  <span class="papertitle">Opt2Skill: Imitating Dynamically-feasible Whole-Body Trajectories for Versatile Humanoid Loco-Manipulation</span>
-                </a>
-                <br>
-                <a href="https://fukangl.github.io/">Fukang Liu</a>,
-                <a href="https://guzhaoyuan.com/" target="_blank">Zhaoyuan Gu</a>, 
-                <a href="https://missinglight.github.io/" target="_blank">Yilin Cai</a>, 
-                <a href="https://ziyi-zhou.github.io/" target="_blank">Ziyi Zhou</a>,
-                <strong>Hyunyoung Jung</strong>,
-                <a href="https://scholar.google.com/citations?user=fPNCtVQAAAAJ&hl=en" target="_blank">Jaehwi Jang</a>,
-                <a href="https://opt2skill.github.io/" target="_blank">Shijie Zhao</a>,
-                <a href="https://faculty.cc.gatech.edu/~sha9/" target="_blank">Sehoon Ha</a>, 
-                <a href="https://research.gatech.edu/people/yue-chen" target="_blank">Yue Chen</a>, 
-                <a href="https://faculty.cc.gatech.edu/~danfei/" target="_blank">Danfei Xu</a>,
-                <a href="https://research.gatech.edu/people/ye-zhao" target="_blank">Ye Zhao</a>
-                <br>
-                <em>RA-L</em>, 2025
-                <br>
-                <a href="https://opt2skill.github.io">project page</a>
-                /
-                <a href="https://www.youtube.com/watch?v=DRHfpCYXJfU">video</a>
-                /
-                <a href="https://arxiv.org/abs/2409.20514">arXiv</a>
-                <p>
-                  We introduce Opt2Skill, an end-to-end pipeline that combines model-based trajectory optimization with RL to achieve robust whole-body loco-manipulation.
-                </p>
-              </td>
-            </tr>
-            
-            <tr onmouseout="crossloco_stop()" onmouseover="crossloco_start()">
-              <td style="padding:20px;width:25%;vertical-align:top">
-                <div class="one">
-                  <div class="two" id='crossloco_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="project_teasers/crossloco/teaser.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='project_teasers/crossloco/teaser.png' width="160">
-                </div>
-                <script type="text/javascript">
-                  function crossloco_start() {
-                    document.getElementById('crossloco_image').style.opacity = "1";
-                  }
-      
-                  function crossloco_stop() {
-                    document.getElementById('crossloco_image').style.opacity = "0";
-                  }
-                  crossloco_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:top">
-                <a href="projects/crossloco/crossloco.html">
-                  <span class="papertitle">CrossLoco: Human Motion Driven Control of Legged Robots via Guided Unsupervised Reinforcement Learning</span>
-                </a>
-                <br>
-                <a href="https://easypapersniper.github.io/">Tianyu Li</a>,
-                <strong>Hyunyoung Jung</strong>,          
-                <a href="https://sites.gatech.edu/matthew-gombolay/">Matthew Gombolay</a>, 
-                <a href="https://ce.gatech.edu/directory/person/yong-kwon-cho">Yong Kwon Cho</a>,
-                <a href="https://faculty.cc.gatech.edu/~sha9/">Sehoon Ha</a>
-                <br>
-                <em>ICLR</em>, 2024
-                <br>
-                <a href="projects/crossloco/crossloco.html">project page</a>
-                /
-                <a href="https://youtu.be/dBM2sTUcO-I">video</a>
-                /
-                <a href="https://arxiv.org/abs/2309.17046">arXiv</a>
-                /
-                <a href="https://openreview.net/pdf?id=UCfz492fM8">paper</a>
-                <p></p>
-                <p>
-                  We introduce a guided unsupervised reinforcement learning framework that simultaneously learns robot skills and their correspondence to human motions.
-                </p>
-              </td>
-            </tr>
-            
-      
-      
-
-          </tbody></table>
-
-          <table>
-            <tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle; line-height:10px">
-                    <h2>Education</h2><br>
-                </td>
-            </tr>
-            </tbody>
-          </table>
-
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto; margin-top:-25px"><tbody>
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;vertical-align:top">
-                <h3 style="line-height: 0.5;" > Georgia Institute of Technology </h3>
-                <em>Ph.D. in Robotics</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Aug. 2024 - Present</em>
-              </td>
-            </tr>
-
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;vertical-align:top">
-                <h3 style="line-height: 0.5;" > Georgia Institute of Technology </h3>
-                <em>M.S in Electrical and Computer Engineering</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Aug. 2022 - May. 2024</em>
-              </td>
-            </tr>
-      
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;width:65%;vertical-align:top">
-                <h3 style="line-height: 0.5;"> Seoul National University </h3>
-                <em>B.S. in Mechanical Engineering</em>
-                <br>
-                <em>B.S. in Computer Science and Engineering</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Mar. 2016 - Aug. 2022</em>
-              </td>
-            </tr>
-
-      
-          </tbody></table>
-
-          <table>
-            <tbody>
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle; line-height:10px">
-                    <h2>Work and Teaching Experiences</h2><br>
-                </td>
-            </tr>
-            </tbody>
-          </table>
-
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto; margin-top:-25px"><tbody>
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;width:65%;vertical-align:top">
-                <h3 style="line-height: 0.5;"> CS 8803 Deep Reinforcment Learning for Intel. Control</h3>
-                <em>Teaching Asistant</em>
-                <br>
-                <em>Georgia Institute of Technology</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Spring 2024</em>
-              </td>
-            </tr>
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;width:65%;vertical-align:top">
-                <h3 style="line-height: 0.5;"> CS 3451 Computer Graphics </h3>
-                <em>Teaching Asistant</em>
-                <br>
-                <em>Georgia Institute of Technology</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Spring 2023</em>
-              </td>
-            </tr>
-
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;width:65%;vertical-align:top">
-                <h3 style="line-height: 0.5;"> Saige Research </h3>
-                <em>Research Intern</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Apr. 2021 - Dec. 2021</em>
-              </td>
-            </tr>
-      
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-              <td style="padding:0px 10px 20px 23px;width:65%;vertical-align:top">
-                <h3 style="line-height: 0.5;"> Samsung Electronics </h3>
-                <em>Student Intern</em>
-              </td>
-              <td style="padding:10px;width:35%;vertical-align:top">
-                <em>Jan. 2021 - Feb. 2021</em>
-              </td>
-            </tr>
-
-      
-          </tbody></table>
-            
-          </tbody></table>
-      
-    
-
-
-
-
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  This template was borrowed from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>
-                  Last update: Aug.2025
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </table>
+      <footer>
+        This template was borrowed from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+        Last update: Dec. 2026
+      </footer>
+    </main>
   </body>
 </html>
